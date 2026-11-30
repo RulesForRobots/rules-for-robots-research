@@ -5,4 +5,4 @@ Open work in this repository only. Work across repositories, and the order of th
 ## Scope and a first plugin
 
 - Decide the scope with the maintainer, and the first project that would use it. The README's scope section is a starting point, not a decision.
-- Then a first plugin, `rfr-research` or narrower, with its stages for `rfr-process`, built the way every plugin is: from a real use, tried on a throwaway repository and then a real project.
+- Then a first plugin, `rfr-research` or narrower, with how its work divides and fills the eight stages of `rfr-process`, built the way every plugin is: from a real use, tried on a throwaway repository and then a real project.
